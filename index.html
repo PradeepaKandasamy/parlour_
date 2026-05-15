@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Beauty Parlour | Premium Salon Services</title>
+    <meta name="description" content="Experience premium beauty services at Aura Beauty Parlour. We offer bridal makeup, hair styling, skin care, and more.">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-text">Aura</span>
+                <span class="logo-subtext">Beauty Parlour</span>
+            </a>
+            
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#reviews" class="nav-link">Reviews</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <a href="#contact" class="btn btn-primary nav-btn">Book Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-container fade-in">
+            <div class="hero-content">
+                <span class="subtitle">Welcome to Elegance</span>
+                <h1 class="title">Discover Your True Beauty</h1>
+                <p class="description">Experience luxury treatments in a relaxing atmosphere. Let our experts enhance your natural radiance.</p>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn btn-primary btn-lg">Book Appointment</a>
+                    <a href="#services" class="btn btn-outline btn-lg">Explore Services</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="subtitle">What We Offer</span>
+                <h2>Our Premium Services</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Bridal Makeup -->
+                <div class="service-card fade-in">
+                    <div class="service-img-wrapper">
+                        <img src="assets/service_bridal.png" alt="Bridal Makeup" class="service-img">
+                        <div class="service-icon"><i class="fas fa-ring"></i></div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Bridal Makeup</h3>
+                        <p>Flawless, long-lasting makeup for your special day. We enhance your natural beauty to make you glow.</p>
+                        <a href="#contact" class="service-link">Book Now <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Hair Styling -->
+                <div class="service-card fade-in" style="transition-delay: 0.1s;">
+                    <div class="service-img-wrapper">
+                        <img src="assets/service_hair.png" alt="Hair Styling" class="service-img">
+                        <div class="service-icon"><i class="fas fa-cut"></i></div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Hair Styling</h3>
+                        <p>From elegant updos to modern blowouts, our stylists create the perfect look for any occasion.</p>
+                        <a href="#contact" class="service-link">Book Now <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Facial & Skin Care -->
+                <div class="service-card fade-in" style="transition-delay: 0.2s;">
+                    <div class="service-img-wrapper">
+                        <img src="assets/service_facial.png" alt="Facial & Skin Care" class="service-img">
+                        <div class="service-icon"><i class="fas fa-spa"></i></div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Facial & Skin Care</h3>
+                        <p>Rejuvenating treatments tailored to your skin type. Cleanse, exfoliate, and hydrate for a radiant complexion.</p>
+                        <a href="#contact" class="service-link">Book Now <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Hair Smoothening -->
+                <div class="service-card fade-in" style="transition-delay: 0.3s;">
+                    <div class="service-img-wrapper">
+                        <img src="assets/service_smoothening.png" alt="Hair Smoothening" class="service-img">
+                        <div class="service-icon"><i class="fas fa-magic"></i></div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Hair Smoothening</h3>
+                        <p>Transform frizzy hair into silky, smooth, and manageable tresses with our premium treatments.</p>
+                        <a href="#contact" class="service-link">Book Now <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section bg-light">
+        <div class="container about-container">
+            <div class="about-content fade-in">
+                <span class="subtitle">About Us</span>
+                <h2>Your Sanctuary of Beauty and Relaxation</h2>
+                <div class="divider align-left"></div>
+                <p>Welcome to Aura Beauty Parlour, where your beauty and comfort are our top priorities. Founded with a passion for excellence, we have created a luxurious space where you can escape the daily grind and indulge in premium treatments.</p>
+                <p>Our team of highly trained professionals is dedicated to providing personalized services in a friendly and hygienic atmosphere. We use only top-tier products to ensure the best results for your skin and hair.</p>
+                <ul class="about-features">
+                    <li><i class="fas fa-check-circle"></i> Experienced Professionals</li>
+                    <li><i class="fas fa-check-circle"></i> Premium Quality Products</li>
+                    <li><i class="fas fa-check-circle"></i> Relaxing Atmosphere</li>
+                    <li><i class="fas fa-check-circle"></i> Personalized Consultations</li>
+                </ul>
+            </div>
+            <div class="about-image fade-in" style="transition-delay: 0.2s;">
+                <div class="image-wrapper">
+                    <img src="assets/gallery_4.png" alt="About Our Salon" class="main-img">
+                    <div class="experience-badge">
+                        <span class="number">10+</span>
+                        <span class="text">Years of<br>Experience</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="subtitle">Our Work</span>
+                <h2>Transformations & Styling</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item fade-in">
+                    <img src="assets/gallery_1.png" alt="Makeup Transformation">
+                    <div class="gallery-overlay">
+                        <span>Bridal Makeup</span>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in" style="transition-delay: 0.1s;">
+                    <img src="assets/gallery_2.png" alt="Nail Art">
+                    <div class="gallery-overlay">
+                        <span>Manicure</span>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in" style="transition-delay: 0.2s;">
+                    <img src="assets/gallery_3.png" alt="Hair Styling">
+                    <div class="gallery-overlay">
+                        <span>Hair Updo</span>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in" style="transition-delay: 0.3s;">
+                    <img src="assets/service_hair.png" alt="Hair Coloring">
+                    <div class="gallery-overlay">
+                        <span>Hair Styling</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5 fade-in">
+                <a href="https://instagram.com" target="_blank" class="btn btn-outline"><i class="fab fa-instagram"></i> View More on Instagram</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section id="reviews" class="reviews section bg-light">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="subtitle">Testimonials</span>
+                <h2>What Our Clients Say</h2>
+                <div class="divider"></div>
+                <div class="google-rating mt-3">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p><strong>4.9/5</strong> based on 120+ Google Reviews</p>
+                </div>
+            </div>
+            
+            <div class="reviews-grid">
+                <div class="review-card fade-in">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <p class="review-text">"Absolutely loved my bridal makeup! The team is so professional and made me feel like a princess on my big day. The makeup lasted all night."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">S</div>
+                        <div class="reviewer-info">
+                            <h4>Sarah Mitchell</h4>
+                            <span class="service-taken">Bridal Makeup</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="review-card fade-in" style="transition-delay: 0.1s;">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <p class="review-text">"The best hair smoothening treatment I've ever had. My hair feels incredibly soft and manageable. The salon atmosphere is so relaxing!"</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">E</div>
+                        <div class="reviewer-info">
+                            <h4>Emily Rodriguez</h4>
+                            <span class="service-taken">Hair Smoothening</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="review-card fade-in" style="transition-delay: 0.2s;">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <p class="review-text">"I come here regularly for facials and they never disappoint. The products they use are top quality and my skin is glowing for days after."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">P</div>
+                        <div class="reviewer-info">
+                            <h4>Priya Patel</h4>
+                            <span class="service-taken">Hydrating Facial</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="subtitle">Get In Touch</span>
+                <h2>Book Your Appointment</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info fade-in">
+                    <div class="info-card">
+                        <div class="icon-circle"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h3>Location</h3>
+                            <p>123 Luxury Avenue, Rose Gold District,<br>New York, NY 10001</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="icon-circle"><i class="fas fa-phone-alt"></i></div>
+                        <div>
+                            <h3>Call Us</h3>
+                            <p><a href="tel:+1234567890" class="text-link">+1 (234) 567-890</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="icon-circle"><i class="fas fa-clock"></i></div>
+                        <div>
+                            <h3>Opening Hours</h3>
+                            <p>Mon - Sat: 9:00 AM - 8:00 PM<br>Sunday: 10:00 AM - 6:00 PM</p>
+                        </div>
+                    </div>
+                    
+                    <div class="whatsapp-box mt-4">
+                        <p>Quick booking available via WhatsApp!</p>
+                        <a href="https://wa.me/1234567890" target="_blank" class="btn btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact-map fade-in" style="transition-delay: 0.2s;">
+                    <!-- Embedded Google Map placeholder -->
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.15830869428!2d-74.119763973046!3d40.69766374874431!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2s!4v1683123456789!5m2!1sen!2s" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <a href="#" class="logo footer-logo">
+                        <span class="logo-text">Aura</span>
+                    </a>
+                    <p class="footer-desc">Your ultimate destination for premium beauty services. We bring out the best in you with our professional touch.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#about">About Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#services">Bridal Makeup</a></li>
+                        <li><a href="#services">Hair Styling</a></li>
+                        <li><a href="#services">Facial & Skin Care</a></li>
+                        <li><a href="#services">Hair Smoothening</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Aura Beauty Parlour. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
